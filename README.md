@@ -1,9 +1,9 @@
 # ai-hardware-test-repository 
-This repository contains a tiny beginner-friendly experiment.
+This repository contains a tiny experiment.
 
 Hello World script
 
-- File: `hello_world.py` (a minimal "Hello, world!" program for beginners)
+- File: `hello_world.py` (a minimal "Hello, world!" program)
 
 Run it in PowerShell:
 
